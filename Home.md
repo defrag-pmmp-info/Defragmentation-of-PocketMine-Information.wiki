@@ -17,3 +17,8 @@ https://ldeluigi.github.io/markdown-docs/#supported-markdown-extensions の記�
 - **footnotes** 脚注を追加できます。[ドキュメント](https://python-markdown.github.io/extensions/footnotes/)参照
 
 そのほかはシステムにかかわるものです。
+
+## 編集時のTips
+編集時に役立つツールを記述していきます。
+- [AsciiTree](https://codogue.com/asciitree/) ディレクトリ構造や木構造を手軽に書けます。
+- [VScode](https://azure.microsoft.com/ja-jp/products/visual-studio-code/) Markdownプレビュー、git関連の操作が一括で行えます。GitHub上で`.`を押しても同様のエディタが開けます。
